@@ -1,0 +1,10 @@
+# Virtual environment
+venv/
+.env/
+
+# Data files
+*.mp4
+*.avi
+
+# Cache
+__pycache__/
